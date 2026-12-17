@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002046-C4E9-PlanarPointSetsHaveQuarterSizeUnitDistanceFreeSubsets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "19420991c210077e42f80d54543a45acb20471a745e603f9ef7e8b277407a59c",
+      "source": {
+        "revision": "80d4b20cc8e93ba3bef13c269d07c1c80a3893ff",
+        "path": "README.md",
+        "sha256": "37bfed977c8249b3a5b478370909c7205c92d5c5cdfdf242abe359d810c233ba",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Item 5, printed p. 171 (PDF p. 5), first paragraph, final sentence asking whether the guaranteed size is at least one quarter.",
+        "prior_credit": "Paul Erdős posed the quarter-size question. The Moser spindle gave an early upper bound, and Croft’s density construction gives a lower bound via translation averaging. Matolcsi, Ruzsa, Varga and Zsámboki obtained the earlier asymptotic upper bound of one quarter. Dúcz and Varga disproved the guarantee in Theorem 1 of their 2026 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every finite set $S\\subseteq\\mathbb{R}^{2}$ of $n$ points contain a subset $T\\subseteq S$ with $|T|\\geq n/4$ such that $\\lVert x-y\\rVert_2\\ne 1$ for every two distinct points $x,y\\in T$? Equivalently, the requested integer size is at least $\\lceil n/4\\rceil$.",
+          "title": "The quarter-size subset avoiding unit distances (Erdős Problem 1070)",
+          "value": "The target makes the finite-set quantifiers and the Euclidean distance condition explicit so a formal disproof can certify a point configuration whose admissible subsets all fall below the quarter-size threshold."
+        },
+        "zh": {
+          "statement": "任给由 $n$ 个点组成的有限点集 $S\\subseteq\\mathbb{R}^{2}$，是否都存在子集 $T\\subseteq S$，使得 $|T|\\geq n/4$，且任意两个不同的点 $x,y\\in T$ 都满足 $\\lVert x-y\\rVert_2\\ne 1$？等价地，所求子集至少包含 $\\lceil n/4\\rceil$ 个点。",
+          "title": "平面点集中避开单位距离的四分之一子集（Erdős 问题 1070）",
+          "value": "该目标明确写出有限点集的量词及欧氏距离条件，使形式化反证能够验证一个所有合格子集均低于四分之一门槛的点集。"
+        }
+      }
+    }
+  }
 }
